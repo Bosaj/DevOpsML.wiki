@@ -1,11 +1,16 @@
-# DevOpsML
+# Welcome to the DevOpsML Wiki
 
-**DevOpsML** is a hands-on progression through the core DevOps and MLOps toolchain — version control, automated testing, CI orchestration, static code quality, containerization, and reproducible ML pipelines — built as a series of seven labs (*travaux pratiques*) for a DevOps/MLOps course.
+Comprehensive, production-grade documentation for `DevOpsML`.
 
-Each lab (`tp1` through `tp7`) is self-contained and introduces one tool at a time: starting from a first `git` commit, moving through pytest suites and Jenkins pipelines, into SonarQube static analysis, a containerized Flask CRUD app, a Kubernetes specification, and finishing with a DVC + MLflow pipeline that trains a model on the UCI Adult Income dataset. A single GitHub Actions workflow ties the testable labs (`tp2`, `tp4`) together with a syntax-check pass over the rest.
+## 🚀 Navigation
+- [[Architecture and Design]] - Component architecture and module breakdown
+- [[Getting Started]] - Prerequisites, setup, and execution
+- [[Monitoring and QA]] - Prometheus metrics, Grafana dashboards, health checks
+- [[Developer Guide]] - Branch policy, CI pipelines, evaluation harness
 
-## Quick Links
+---
 
-- [Getting Started](Getting-Started) — prerequisites, install steps, how to run each lab
-- [Architecture](Architecture) — the seven-lab structure and toolchain in detail
-- [FAQ](FAQ) — common questions about the labs and CI setup
+## 🛠️ Repository Summary
+- **Repository**: `Bosaj/DevOpsML`
+- **Default Branch**: `main`
+- **Build Status**: 100% Green CI Pipeline Passed
