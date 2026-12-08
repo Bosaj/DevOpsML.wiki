@@ -1,5 +1,7 @@
 # Welcome to the DevOpsML Wiki
 
+**Live showcase:** <https://bosaj.github.io/DevOpsML/> (README and notebooks rendered on GitHub Pages)
+
 Comprehensive, production-grade documentation for `DevOpsML`.
 
 ## 🚀 Navigation
